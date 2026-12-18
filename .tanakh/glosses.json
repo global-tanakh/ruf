@@ -1,0 +1,1561 @@
+{
+"format": "make-tanakh-glosses/1",
+"language": "ruf",
+"source": {
+"repo": "larsgson/make-tanakh-work",
+"commit": "11031214",
+"editions": [
+"ruf_BSB"
+],
+"chapters": 6
+},
+"licence": "CC0-1.0 (counts from our drafts); lexemes: MACULA Hebrew (WLC) via lexeme-spine-macula, CC BY 4.0",
+"lexemes": {
+"hbo:0001": [
+[
+"aba",
+1
+],
+[
+"iwabala",
+1
+]
+],
+"hbo:0216": [
+[
+"ghumwanga",
+2
+]
+],
+"hbo:0251": [
+[
+"ndughu",
+1
+]
+],
+"hbo:0310": [
+[
+"hambele ha",
+1
+]
+],
+"hbo:0314": [
+[
+"hambele",
+1
+]
+],
+"hbo:0339": [
+[
+"kumwani",
+1
+]
+],
+"hbo:0369": [
+[
+"ng aitsomala baye",
+1
+],
+[
+"tsalyahela",
+1
+]
+],
+"hbo:0376": [
+[
+"iwanu imunu",
+1
+],
+[
+"chila imunu",
+1
+],
+[
+"imunu",
+1
+]
+],
+"hbo:0410": [
+[
+"imulungu",
+1
+]
+],
+"hbo:0413": [
+[
+"mna",
+1
+]
+],
+"hbo:0430": [
+[
+"imulungu",
+1
+]
+],
+"hbo:0518": [
+[
+"haulapfighwe",
+1
+],
+[
+"ila",
+1
+]
+],
+"hbo:0559": [
+[
+"kumlongela",
+1
+]
+],
+"hbo:0591": [
+[
+"tsimeli",
+1
+]
+],
+"hbo:0595": [
+[
+"nene",
+1
+]
+],
+"hbo:0748": [
+[
+"katsokala mengi",
+1
+]
+],
+"hbo:0776": [
+[
+"isi",
+5
+]
+],
+"hbo:0817": [
+[
+"nambiko ukuleghusa matotso",
+1
+]
+],
+"hbo:0834": [
+[
+"awala",
+1
+],
+[
+"lyanyikile",
+1
+],
+[
+"lyanitsotenda",
+1
+],
+[
+"ilikalile",
+1
+]
+],
+"hbo:0853": [
+[
+"kuutenda",
+1
+],
+[
+"watsonimanya",
+1
+]
+],
+"hbo:0854": [
+[
+"ne",
+4
+],
+[
+"hamwe na",
+2
+]
+],
+"hbo:0871a": [
+[
+"mna",
+5
+],
+[
+"kwa",
+5
+],
+[
+"mchisi",
+1
+],
+[
+"kamwikila",
+1
+],
+[
+"yalonge",
+1
+],
+[
+"mmoko",
+1
+],
+[
+"ghamoko",
+1
+],
+[
+"wawo",
+1
+]
+],
+"hbo:0935": [
+[
+"kwingila",
+1
+],
+[
+"ghakutsa",
+1
+]
+],
+"hbo:0953": [
+[
+"lipondo",
+2
+]
+],
+"hbo:0959": [
+[
+"kabetsighwa",
+2
+]
+],
+"hbo:1004": [
+[
+"iwanu wa",
+3
+],
+[
+"ing anda",
+1
+]
+],
+"hbo:1121": [
+[
+"imwana",
+2
+]
+],
+"hbo:1166": [
+[
+"tsaniwa mmale",
+1
+]
+],
+"hbo:1285": [
+[
+"laghano",
+4
+]
+],
+"hbo:1368": [
+[
+"yana ingupfu",
+1
+]
+],
+"hbo:1419": [
+[
+"mkulu",
+1
+],
+[
+"iwakulu",
+1
+]
+],
+"hbo:1471": [
+[
+"iwanu wayahudi",
+1
+]
+],
+"hbo:1540": [
+[
+"walongelighwa",
+1
+]
+],
+"hbo:1551": [
+[
+"galilaya",
+1
+]
+],
+"hbo:1732": [
+[
+"daudi",
+1
+]
+],
+"hbo:1792": [
+[
+"kahondighwa",
+1
+],
+[
+"kumhonda",
+1
+]
+],
+"hbo:1826a": [
+[
+"mwinyamale",
+1
+]
+],
+"hbo:1847b": [
+[
+"ukumanya",
+1
+]
+],
+"hbo:1870": [
+[
+"inzila",
+2
+]
+],
+"hbo:1886a": [
+[
+"ufalume",
+2
+],
+[
+"iwanu",
+1
+],
+[
+"iwoghenda",
+1
+]
+],
+"hbo:1886c": [
+[
+"ya",
+2
+]
+],
+"hbo:1886d": [
+[
+"iwali",
+1
+],
+[
+"kuutenda",
+1
+]
+],
+"hbo:1930a": [
+[
+"ng atumtunyile",
+1
+],
+[
+"miyaghe",
+1
+]
+],
+"hbo:1931": [
+[
+"yeye",
+2
+]
+],
+"hbo:1961": [
+[
+"utsakuwa",
+1
+],
+[
+"nitsakuwa",
+1
+],
+[
+"watsakuwa",
+1
+]
+],
+"hbo:1980": [
+[
+"iwoghenda",
+1
+]
+],
+"hbo:1992": [
+[
+"wawo",
+1
+],
+[
+"agho",
+1
+],
+[
+"nawo",
+1
+]
+],
+"hbo:2009": [
+[
+"loleni",
+1
+]
+],
+"hbo:2050b": [
+[
+"na",
+9
+],
+[
+"lekeni",
+3
+],
+[
+"naye",
+1
+],
+[
+"wala",
+1
+],
+[
+"hanitsakwika",
+1
+],
+[
+"ne",
+1
+],
+[
+"hata",
+1
+],
+[
+"nitsakuwa",
+1
+]
+],
+"hbo:2050c": [
+[
+"wake",
+3
+],
+[
+"mwake",
+2
+],
+[
+"yake",
+2
+],
+[
+"kwake",
+2
+],
+[
+"lyake",
+1
+],
+[
+"katowighwa",
+1
+],
+[
+"pfake",
+1
+],
+[
+"kamwikila",
+1
+]
+],
+"hbo:2063": [
+[
+"aghano",
+1
+],
+[
+"alino",
+1
+]
+],
+"hbo:2074": [
+[
+"zabuloni",
+1
+]
+],
+"hbo:2142": [
+[
+"sitsotsipfikitsa",
+1
+]
+],
+"hbo:2233": [
+[
+"watsukulu",
+1
+]
+],
+"hbo:2250": [
+[
+"pfilonda",
+1
+]
+],
+"hbo:2256": [
+[
+"imitsabi",
+1
+]
+],
+"hbo:2310": [
+[
+"kulemighwa",
+1
+]
+],
+"hbo:2319": [
+[
+"lya sambi",
+1
+]
+],
+"hbo:2388": [
+[
+"haniwakindile",
+1
+]
+],
+"hbo:2403": [
+[
+"nzambi",
+1
+]
+],
+"hbo:2470": [
+[
+"kumghalila maghayo",
+1
+]
+],
+"hbo:2483": [
+[
+"utamu",
+1
+]
+],
+"hbo:2490a": [
+[
+"kahomighwa",
+1
+]
+],
+"hbo:2555": [
+[
+"ughobo",
+1
+]
+],
+"hbo:2654": [
+[
+"kanoghelighwa",
+1
+]
+],
+"hbo:2656": [
+[
+"aghala ighomnoghela",
+1
+]
+],
+"hbo:2691": [
+[
+"ichibwalu",
+1
+]
+],
+"hbo:2803": [
+[
+"ng atumtunyile",
+1
+]
+],
+"hbo:2822": [
+[
+"mchisi",
+1
+]
+],
+"hbo:2883": [
+[
+"katsama",
+1
+]
+],
+"hbo:2916": [
+[
+"likododo",
+2
+]
+],
+"hbo:2967a": [
+[
+"wangu",
+2
+],
+[
+"lyangu",
+1
+],
+[
+"ghangu",
+1
+],
+[
+"watsonimanya",
+1
+]
+],
+"hbo:3027": [
+[
+"mmoko",
+1
+],
+[
+"ghamoko",
+1
+]
+],
+"hbo:3045": [
+[
+"iyamanyile",
+1
+],
+[
+"mmanye",
+1
+],
+[
+"watsonimanya",
+1
+]
+],
+"hbo:3063": [
+[
+"yuda",
+1
+]
+],
+"hbo:3068": [
+[
+"imndewa",
+9
+]
+],
+"hbo:3117": [
+[
+"ghamatsuwa",
+2
+],
+[
+"matsuwa",
+1
+],
+[
+"litsuwa",
+1
+]
+],
+"hbo:3205": [
+[
+"kelekighwa",
+1
+]
+],
+"hbo:3206": [
+[
+"imwana",
+1
+]
+],
+"hbo:3213": [
+[
+"mlile",
+1
+]
+],
+"hbo:3220": [
+[
+"ibahali",
+2
+]
+],
+"hbo:3289a": [
+[
+"mshauli",
+1
+]
+],
+"hbo:3318": [
+[
+"kuwalongotsa walawe",
+1
+]
+],
+"hbo:3383": [
+[
+"yoridani",
+1
+]
+],
+"hbo:3414a": [
+[
+"yeremiya",
+3
+]
+],
+"hbo:3427": [
+[
+"iwakalile",
+1
+],
+[
+"iwokala",
+1
+]
+],
+"hbo:3478": [
+[
+"isiraeli",
+2
+]
+],
+"hbo:3509a": [
+[
+"ka",
+2
+],
+[
+"mna",
+1
+],
+[
+"ng alitseghala ne",
+1
+]
+],
+"hbo:3509c": [
+[
+"wenu",
+1
+]
+],
+"hbo:3513": [
+[
+"katsoitunya",
+1
+]
+],
+"hbo:3559": [
+[
+"kuutenda wime ghoya",
+1
+]
+],
+"hbo:3588": [
+[
+"kwaapfila",
+4
+],
+[
+"lekeni",
+2
+],
+[
+"ila",
+1
+]
+],
+"hbo:3605": [
+[
+"twose",
+2
+],
+[
+"wose",
+1
+]
+],
+"hbo:3678": [
+[
+"ichighoda",
+1
+]
+],
+"hbo:3772": [
+[
+"hanitsakwika",
+1
+],
+[
+"lyanyikile",
+1
+],
+[
+"lyanitsotenda",
+1
+]
+],
+"hbo:3789": [
+[
+"nitsoghandika",
+1
+]
+],
+"hbo:3794": [
+[
+"kitimu",
+1
+]
+],
+"hbo:3807a": [
+[
+"kuna",
+1
+],
+[
+"iwali",
+1
+],
+[
+"kwaajili",
+1
+],
+[
+"tweng ighwa",
+1
+],
+[
+"utsoghendelela kongetseka",
+1
+],
+[
+"na",
+1
+],
+[
+"ili",
+1
+],
+[
+"kukinda",
+1
+]
+],
+"hbo:3807z": [
+[
+"walongelighwa",
+1
+]
+],
+"hbo:3808": [
+[
+"kuduhu",
+2
+],
+[
+"ng atumtunyile baye",
+1
+],
+[
+"ng atendile baye",
+1
+],
+[
+"wala baye",
+1
+],
+[
+"ng alitseghala baye",
+1
+],
+[
+"sitsotsipfikitsa",
+1
+]
+],
+"hbo:3820": [
+[
+"mimoyo",
+1
+]
+],
+"hbo:3925": [
+[
+"yatsomlangulitsa",
+1
+]
+],
+"hbo:3947": [
+[
+"wamsola",
+1
+]
+],
+"hbo:3963a": [
+[
+"wawo",
+3
+],
+[
+"tsawo",
+2
+],
+[
+"ghuwamwemwesela",
+1
+],
+[
+"walongelighwa",
+1
+],
+[
+"haniwakindile",
+1
+],
+[
+"kuwalongotsa",
+1
+],
+[
+"mwawo",
+1
+],
+[
+"yawo",
+1
+]
+],
+"hbo:4148": [
+[
+"katowighwa",
+1
+]
+],
+"hbo:4155": [
+[
+"ichisi",
+1
+]
+],
+"hbo:4164": [
+[
+"usungu",
+1
+]
+],
+"hbo:4194": [
+[
+"ukufa",
+1
+]
+],
+"hbo:4307": [
+[
+"iwabetetsi",
+1
+]
+],
+"hbo:4325": [
+[
+"ghamatsi",
+1
+]
+],
+"hbo:4341": [
+[
+"usungu",
+1
+]
+],
+"hbo:4428": [
+[
+"mfalume",
+1
+]
+],
+"hbo:4441a": [
+[
+"malikiya",
+1
+]
+],
+"hbo:4467": [
+[
+"ufalume",
+1
+]
+],
+"hbo:4480": [
+[
+"kulawa",
+3
+],
+[
+"kwaajili",
+2
+],
+[
+"kuduhu",
+1
+],
+[
+"hanu",
+1
+],
+[
+"kuna",
+1
+],
+[
+"hambele ha",
+1
+],
+[
+"mna",
+1
+]
+],
+"hbo:4564": [
+[
+"wofisa",
+1
+]
+],
+"hbo:4714": [
+[
+"misiri",
+1
+]
+],
+"hbo:4766": [
+[
+"utsoghendelela kongetseka",
+1
+]
+],
+"hbo:4820": [
+[
+"ughutsu",
+1
+]
+],
+"hbo:4853a": [
+[
+"usenga",
+1
+]
+],
+"hbo:4941": [
+[
+"ghanoghile",
+1
+]
+],
+"hbo:4951": [
+[
+"ufalume",
+2
+]
+],
+"hbo:5002": [
+[
+"kolonga",
+4
+]
+],
+"hbo:5050": [
+[
+"ghuwamwemwesela",
+1
+]
+],
+"hbo:5089a": [
+[
+"nitsoghandika",
+1
+]
+],
+"hbo:5105a": [
+[
+"twetwe",
+4
+],
+[
+"yetu",
+1
+],
+[
+"tweng ighwa",
+1
+],
+[
+"ghetu",
+1
+],
+[
+"tsetu",
+1
+]
+],
+"hbo:5105b": [
+[
+"yeye",
+1
+]
+],
+"hbo:5204a": [
+[
+"haniwakindile",
+1
+]
+],
+"hbo:5315": [
+[
+"ugima",
+2
+]
+],
+"hbo:5321": [
+[
+"nafutali",
+1
+]
+],
+"hbo:5414": [
+[
+"tweng ighwa",
+1
+],
+[
+"keng ighwa",
+1
+],
+[
+"nitsakwika",
+1
+]
+],
+"hbo:5445": [
+[
+"katsobapa",
+1
+]
+],
+"hbo:5503": [
+[
+"wachulutsi",
+1
+]
+],
+"hbo:5545": [
+[
+"nitsowaleghusila",
+1
+]
+],
+"hbo:5582": [
+[
+"kukinda",
+1
+]
+],
+"hbo:5650": [
+[
+"mtumighwa",
+1
+]
+],
+"hbo:5674": [
+[
+"waloka",
+1
+]
+],
+"hbo:5676": [
+[
+"kumwambu",
+1
+]
+],
+"hbo:5703": [
+[
+"ghamatsuwa ghose",
+1
+]
+],
+"hbo:5704": [
+[
+"na",
+1
+],
+[
+"mbaka",
+1
+]
+],
+"hbo:5750": [
+[
+"keli",
+2
+]
+],
+"hbo:5769": [
+[
+"ghamatsuwa ghose",
+1
+]
+],
+"hbo:5771": [
+[
+"nzambi",
+3
+],
+[
+"matotso",
+1
+]
+],
+"hbo:5921": [
+[
+"mna",
+2
+],
+[
+"ghuwamwemwesela",
+1
+],
+[
+"mmahegha",
+1
+],
+[
+"kutawala",
+1
+],
+[
+"katowighwa",
+1
+],
+[
+"hata",
+1
+]
+],
+"hbo:5971": [
+[
+"iwanu",
+2
+]
+],
+"hbo:5999": [
+[
+"usungu",
+1
+]
+],
+"hbo:6213": [
+[
+"chitsotenda",
+1
+],
+[
+"ng atendile",
+1
+]
+],
+"hbo:6223": [
+[
+"tajili",
+1
+]
+],
+"hbo:6256": [
+[
+"ichipindi",
+1
+]
+],
+"hbo:6258": [
+[
+"sambi",
+1
+]
+],
+"hbo:6293": [
+[
+"kamwikila",
+1
+]
+],
+"hbo:6310": [
+[
+"yalonge",
+1
+]
+],
+"hbo:6382": [
+[
+"ukukangawatsa",
+1
+]
+],
+"hbo:6437": [
+[
+"kahunduka",
+1
+]
+],
+"hbo:6440": [
+[
+"ichihanga",
+1
+]
+],
+"hbo:6565": [
+[
+"ng awakindile baye",
+1
+]
+],
+"hbo:6588": [
+[
+"ghamatotso",
+1
+]
+],
+"hbo:6629": [
+[
+"iwang olo",
+1
+]
+],
+"hbo:6635": [
+[
+"yana ingupfu",
+1
+]
+],
+"hbo:6662": [
+[
+"iyanoghile",
+1
+]
+],
+"hbo:6663": [
+[
+"katsowatenda ihaki",
+1
+]
+],
+"hbo:6666": [
+[
+"ihaki",
+1
+]
+],
+"hbo:6721": [
+[
+"sidoni",
+1
+]
+],
+"hbo:6743": [
+[
+"ghatsobweda",
+1
+]
+],
+"hbo:6757": [
+[
+"ichimbeho cha lifwa",
+1
+]
+],
+"hbo:6865": [
+[
+"tiro",
+1
+]
+],
+"hbo:6913": [
+[
+"likabuli",
+1
+]
+],
+"hbo:6996": [
+[
+"iwadodo",
+1
+]
+],
+"hbo:7043": [
+[
+"kaihulumsa",
+1
+]
+],
+"hbo:7068": [
+[
+"chepfu",
+1
+]
+],
+"hbo:7093": [
+[
+"ng aitsomala",
+1
+]
+],
+"hbo:7121": [
+[
+"katsokemighwa",
+1
+]
+],
+"hbo:7130": [
+[
+"mghati",
+1
+]
+],
+"hbo:7200": [
+[
+"katsolola",
+2
+],
+[
+"wona",
+1
+]
+],
+"hbo:7223": [
+[
+"mwanduso",
+1
+]
+],
+"hbo:7227": [
+[
+"wengi",
+1
+]
+],
+"hbo:7453": [
+[
+"miyaghe",
+1
+]
+],
+"hbo:7495": [
+[
+"tuhonetsighwa",
+1
+]
+],
+"hbo:7563": [
+[
+"iwehile",
+1
+]
+],
+"hbo:7646": [
+[
+"katseghuta",
+1
+]
+],
+"hbo:7703": [
+[
+"ghuhinyighwa",
+1
+]
+],
+"hbo:7760": [
+[
+"haulapfighwe",
+1
+]
+],
+"hbo:7926": [
+[
+"mmahegha",
+1
+]
+],
+"hbo:7965": [
+[
+"tseghamba",
+3
+]
+],
+"hbo:7971": [
+[
+"wamhulumsa",
+1
+]
+],
+"hbo:7993": [
+[
+"wamwasa",
+1
+]
+],
+"hbo:8034": [
+[
+"taghwa",
+1
+]
+],
+"hbo:8269": [
+[
+"imkulu",
+1
+]
+],
+"hbo:8451": [
+[
+"ghamalaghitso",
+1
+]
+],
+"hbo:8582": [
+[
+"iwaghile",
+1
+]
+],
+"hbo:8659": [
+[
+"tarishishi",
+1
+]
+]
+}
+}
