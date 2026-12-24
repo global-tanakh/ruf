@@ -3,11 +3,11 @@
 "language": "ruf",
 "source": {
 "repo": "larsgson/make-tanakh-work",
-"commit": "11031214",
+"commit": "d69accc2",
 "editions": [
 "ruf_BSB"
 ],
-"chapters": 6
+"chapters": 15
 },
 "licence": "CC0-1.0 (counts from our drafts); lexemes: MACULA Hebrew (WLC) via lexeme-spine-macula, CC BY 4.0",
 "lexemes": {
@@ -21,10 +21,34 @@
 1
 ]
 ],
+"hbo:0006": [
+[
+"nikuhinya",
+1
+]
+],
+"hbo:0068": [
+[
+"ghamabwe",
+1
+]
+],
+"hbo:0120": [
+[
+"imunu",
+1
+]
+],
 "hbo:0216": [
 [
 "ghumwanga",
 2
+]
+],
+"hbo:0247": [
+[
+"nitsokwing a ngupfu",
+1
 ]
 ],
 "hbo:0251": [
@@ -36,6 +60,12 @@
 "hbo:0310": [
 [
 "hambele ha",
+1
+]
+],
+"hbo:0312": [
+[
+"yungi",
 1
 ]
 ],
@@ -52,6 +82,10 @@
 ]
 ],
 "hbo:0369": [
+[
+"kuduhu",
+3
+],
 [
 "ng aitsomala baye",
 1
@@ -78,10 +112,18 @@
 "hbo:0410": [
 [
 "imulungu",
-1
+2
 ]
 ],
 "hbo:0413": [
+[
+"kochililila",
+1
+],
+[
+"limtsila",
+1
+],
 [
 "mna",
 1
@@ -90,7 +132,7 @@
 "hbo:0430": [
 [
 "imulungu",
-1
+4
 ]
 ],
 "hbo:0518": [
@@ -103,10 +145,30 @@
 1
 ]
 ],
+"hbo:0526": [
+[
+"amoni",
+1
+]
+],
 "hbo:0559": [
+[
+"kulonga",
+1
+],
+[
+"kolonga",
+1
+],
 [
 "kumlongela",
 1
+]
+],
+"hbo:0589": [
+[
+"nene",
+2
 ]
 ],
 "hbo:0591": [
@@ -118,6 +180,24 @@
 "hbo:0595": [
 [
 "nene",
+2
+]
+],
+"hbo:0637": [
+[
+"hata ka",
+1
+]
+],
+"hbo:0657": [
+[
+"kuduhu",
+1
+]
+],
+"hbo:0665": [
+[
+"lipfu",
 1
 ]
 ],
@@ -131,6 +211,38 @@
 [
 "isi",
 5
+],
+[
+"muisi",
+1
+]
+],
+"hbo:0779": [
+[
+"yalighitighwe",
+1
+]
+],
+"hbo:0784": [
+[
+"ghumoto",
+1
+]
+],
+"hbo:0795": [
+[
+"ashidodi",
+1
+],
+[
+"ghumji aghwo",
+1
+]
+],
+"hbo:0804": [
+[
+"ashuru",
+1
 ]
 ],
 "hbo:0817": [
@@ -142,6 +254,14 @@
 "hbo:0834": [
 [
 "awala",
+1
+],
+[
+"limtsila",
+1
+],
+[
+"iyehuwila",
 1
 ],
 [
@@ -163,6 +283,14 @@
 1
 ],
 [
+"iyatumighwe",
+1
+],
+[
+"kwikombola",
+1
+],
+[
 "watsonimanya",
 1
 ]
@@ -177,17 +305,35 @@
 2
 ]
 ],
+"hbo:0859": [
+[
+"tsakukala",
+1
+]
+],
 "hbo:0871a": [
 [
 "mna",
-5
+10
 ],
 [
 "kwa",
-5
+6
+],
+[
+"mghati",
+2
 ],
 [
 "mchisi",
+1
+],
+[
+"iyatumighwe",
+1
+],
+[
+"kaghutowa",
 1
 ],
 [
@@ -197,21 +343,13 @@
 [
 "yalonge",
 1
-],
-[
-"mmoko",
-1
-],
-[
-"ghamoko",
-1
-],
-[
-"wawo",
-1
 ]
 ],
 "hbo:0935": [
+[
+"hayapfikile",
+1
+],
 [
 "kwingila",
 1
@@ -233,6 +371,12 @@
 2
 ]
 ],
+"hbo:0982": [
+[
+"iyehuwila",
+1
+]
+],
 "hbo:1004": [
 [
 "iwanu wa",
@@ -243,15 +387,27 @@
 1
 ]
 ],
+"hbo:1116": [
+[
+"mchanya",
+1
+]
+],
 "hbo:1121": [
 [
 "imwana",
-2
+3
 ]
 ],
 "hbo:1166": [
 [
 "tsaniwa mmale",
+1
+]
+],
+"hbo:1254": [
+[
+"haulumbighwe",
 1
 ]
 ],
@@ -261,9 +417,27 @@
 4
 ]
 ],
+"hbo:1320": [
+[
+"lukuli",
+1
+]
+],
+"hbo:1361": [
+[
+"ghweghoda",
+1
+]
+],
 "hbo:1368": [
 [
 "yana ingupfu",
+1
+]
+],
+"hbo:1397": [
+[
+"imunu",
 1
 ]
 ],
@@ -295,6 +469,12 @@
 1
 ]
 ],
+"hbo:1697": [
+[
+"longa",
+1
+]
+],
 "hbo:1732": [
 [
 "daudi",
@@ -308,6 +488,12 @@
 ],
 [
 "kumhonda",
+1
+]
+],
+"hbo:1819": [
+[
+"nitsetenda imwenyegho",
 1
 ]
 ],
@@ -327,6 +513,10 @@
 [
 "inzila",
 2
+],
+[
+"tsinzila",
+1
 ]
 ],
 "hbo:1886a": [
@@ -341,12 +531,30 @@
 [
 "iwoghenda",
 1
+],
+[
+"ayula",
+1
+],
+[
+"ghwe",
+1
+]
+],
+"hbo:1886b": [
+[
+"angu",
+1
 ]
 ],
 "hbo:1886c": [
 [
 "ya",
 2
+],
+[
+"ashidodi",
+1
 ]
 ],
 "hbo:1886d": [
@@ -357,9 +565,35 @@
 [
 "kuutenda",
 1
+],
+[
+"kaghusola",
+1
+]
+],
+"hbo:1886j": [
+[
+"ighehile",
+1
 ]
 ],
 "hbo:1930a": [
+[
+"ghumwaghitsa",
+1
+],
+[
+"wochinula",
+1
+],
+[
+"kuchighala",
+1
+],
+[
+"wochika",
+1
+],
 [
 "ng atumtunyile",
 1
@@ -373,11 +607,19 @@
 [
 "yeye",
 2
+],
+[
+"alino",
+1
 ]
 ],
 "hbo:1961": [
 [
 "utsakuwa",
+1
+],
+[
+"limtsila",
 1
 ],
 [
@@ -415,10 +657,26 @@
 1
 ]
 ],
+"hbo:2022": [
+[
+"ichidunda",
+1
+]
+],
+"hbo:2048a": [
+[
+"ighughutsukighwe",
+1
+]
+],
 "hbo:2050b": [
 [
 "na",
-9
+13
+],
+[
+"wala",
+5
 ],
 [
 "lekeni",
@@ -426,36 +684,36 @@
 ],
 [
 "naye",
+2
+],
+[
+"kaghutowa",
 1
 ],
 [
-"wala",
+"utunitso",
 1
 ],
 [
-"hanitsakwika",
+"hata ka",
 1
 ],
 [
-"ne",
-1
-],
-[
-"hata",
-1
-],
-[
-"nitsakuwa",
+"wochika",
 1
 ]
 ],
 "hbo:2050c": [
 [
 "wake",
-3
+4
 ],
 [
 "mwake",
+2
+],
+[
+"hake",
 2
 ],
 [
@@ -471,15 +729,11 @@
 1
 ],
 [
-"katowighwa",
+"iyatumighwe",
 1
 ],
 [
-"pfake",
-1
-],
-[
-"kamwikila",
+"imwenyegho",
 1
 ]
 ],
@@ -499,9 +753,25 @@
 1
 ]
 ],
+"hbo:2108": [
+[
+"ila",
+1
+]
+],
 "hbo:2142": [
 [
+"mkumbuke",
+1
+],
+[
 "sitsotsipfikitsa",
+1
+]
+],
+"hbo:2220": [
+[
+"ngupfu",
 1
 ]
 ],
@@ -541,9 +811,21 @@
 1
 ]
 ],
+"hbo:2398": [
+[
+"kutenda nzambi",
+1
+]
+],
 "hbo:2403": [
 [
 "nzambi",
+1
+]
+],
+"hbo:2451": [
+[
+"ihekima",
 1
 ]
 ],
@@ -559,6 +841,12 @@
 1
 ]
 ],
+"hbo:2490": [
+[
+"nikuwinga chinyala",
+1
+]
+],
 "hbo:2490a": [
 [
 "kahomighwa",
@@ -568,7 +856,7 @@
 "hbo:2555": [
 [
 "ughobo",
-1
+2
 ]
 ],
 "hbo:2654": [
@@ -616,10 +904,26 @@
 "hbo:2967a": [
 [
 "wangu",
-2
+3
 ],
 [
 "lyangu",
+2
+],
+[
+"kwangu",
+1
+],
+[
+"ghwangu",
+1
+],
+[
+"nene niliyeka",
+1
+],
+[
+"nene",
 1
 ],
 [
@@ -628,6 +932,12 @@
 ],
 [
 "watsonimanya",
+1
+]
+],
+"hbo:2977a": [
+[
+"yosia",
 1
 ]
 ],
@@ -642,6 +952,10 @@
 ]
 ],
 "hbo:3045": [
+[
+"ng unimanyile",
+1
+],
 [
 "iyamanyile",
 1
@@ -658,26 +972,26 @@
 "hbo:3063": [
 [
 "yuda",
-1
+2
 ]
 ],
 "hbo:3068": [
 [
 "imndewa",
-9
+14
 ]
 ],
 "hbo:3117": [
 [
 "ghamatsuwa",
+3
+],
+[
+"litsuwa",
 2
 ],
 [
 "matsuwa",
-1
-],
-[
-"litsuwa",
 1
 ]
 ],
@@ -705,9 +1019,27 @@
 2
 ]
 ],
+"hbo:3225": [
+[
+"ghumoko kujilo",
+1
+]
+],
 "hbo:3289a": [
 [
 "mshauli",
+1
+]
+],
+"hbo:3308": [
+[
+"ukunogha",
+1
+]
+],
+"hbo:3314": [
+[
+"utunitso",
 1
 ]
 ],
@@ -739,6 +1071,12 @@
 1
 ]
 ],
+"hbo:3467": [
+[
+"kumkombola",
+1
+]
+],
 "hbo:3478": [
 [
 "isiraeli",
@@ -759,6 +1097,40 @@
 1
 ]
 ],
+"hbo:3509b": [
+[
+"mwako",
+2
+],
+[
+"kwako",
+2
+],
+[
+"nitsokwing a",
+1
+],
+[
+"tsako",
+1
+],
+[
+"haulumbighwe",
+1
+],
+[
+"nikuwinga",
+1
+],
+[
+"nikuhinya",
+1
+],
+[
+"ghwako",
+1
+]
+],
 "hbo:3509c": [
 [
 "wenu",
@@ -771,6 +1143,18 @@
 1
 ]
 ],
+"hbo:3519": [
+[
+"utunitso",
+1
+]
+],
+"hbo:3541": [
+[
+"apfino",
+1
+]
+],
 "hbo:3559": [
 [
 "kuutenda wime ghoya",
@@ -780,7 +1164,7 @@
 "hbo:3588": [
 [
 "kwaapfila",
-4
+5
 ],
 [
 "lekeni",
@@ -801,9 +1185,21 @@
 1
 ]
 ],
+"hbo:3644": [
+[
+"iyali ka",
+1
+]
+],
 "hbo:3678": [
 [
 "ichighoda",
+1
+]
+],
+"hbo:3742": [
+[
+"kelubi",
 1
 ]
 ],
@@ -833,7 +1229,17 @@
 1
 ]
 ],
+"hbo:3802": [
+[
+"mmahegha",
+1
+]
+],
 "hbo:3807a": [
+[
+"ili",
+2
+],
 [
 "kuna",
 1
@@ -859,10 +1265,6 @@
 1
 ],
 [
-"ili",
-1
-],
-[
 "kukinda",
 1
 ]
@@ -879,29 +1281,53 @@
 2
 ],
 [
-"ng atumtunyile baye",
+"sitsomwing a baye sitsopfing a baye",
 1
 ],
 [
-"ng atendile baye",
+"ng odaha baye",
 1
 ],
 [
-"wala baye",
+"wala",
 1
 ],
 [
-"ng alitseghala baye",
+"si baye",
 1
 ],
 [
-"sitsotsipfikitsa",
+"ng unimanyile baye",
+1
+],
+[
+"ng achihighisika baye",
+1
+],
+[
+"ng achimwidika baye",
 1
 ]
 ],
 "hbo:3820": [
 [
+"ghumoyo",
+3
+],
+[
 "mimoyo",
+1
+]
+],
+"hbo:3898": [
+[
+"kaghutowa",
+1
+]
+],
+"hbo:3920": [
+[
+"kaghusola",
 1
 ]
 ],
@@ -969,6 +1395,12 @@
 1
 ]
 ],
+"hbo:4185": [
+[
+"ng achihighisika",
+1
+]
+],
 "hbo:4194": [
 [
 "ukufa",
@@ -993,9 +1425,25 @@
 1
 ]
 ],
+"hbo:4390": [
+[
+"umema",
+1
+]
+],
+"hbo:4427": [
+[
+"utawala",
+1
+]
+],
 "hbo:4428": [
 [
 "mfalume",
+3
+],
+[
+"wafalume",
 1
 ]
 ],
@@ -1014,7 +1462,11 @@
 "hbo:4480": [
 [
 "kulawa",
-3
+8
+],
+[
+"mna",
+2
 ],
 [
 "kwaajili",
@@ -1037,7 +1489,7 @@
 1
 ],
 [
-"mna",
+"ghomleka",
 1
 ]
 ],
@@ -1047,9 +1499,21 @@
 1
 ]
 ],
+"hbo:4672": [
+[
+"haghakoneka",
+1
+]
+],
 "hbo:4714": [
 [
 "misiri",
+1
+]
+],
+"hbo:4725": [
+[
+"hanu",
 1
 ]
 ],
@@ -1125,11 +1589,31 @@
 ],
 "hbo:5105b": [
 [
+"kumkombola",
+1
+],
+[
 "yeye",
 1
 ]
 ],
+"hbo:5117": [
+[
+"wochika",
+1
+]
+],
+"hbo:5186": [
+[
+"ghumwaghitsa",
+1
+]
+],
 "hbo:5204a": [
+[
+"ng unimanyile",
+1
+],
 [
 "haniwakindile",
 1
@@ -1139,11 +1623,27 @@
 [
 "ugima",
 2
+],
+[
+"imwenyegho",
+1
 ]
 ],
 "hbo:5321": [
 [
 "nafutali",
+1
+]
+],
+"hbo:5337": [
+[
+"kwikombola",
+1
+]
+],
+"hbo:5375": [
+[
+"wochinula",
 1
 ]
 ],
@@ -1153,23 +1653,47 @@
 1
 ],
 [
+"sitsomwing a sitsopfing a",
+1
+],
+[
 "keng ighwa",
 1
 ],
 [
 "nitsakwika",
 1
+],
+[
+"nikwika",
+1
 ]
 ],
 "hbo:5445": [
 [
+"kuchighala",
+1
+],
+[
 "katsobapa",
+1
+]
+],
+"hbo:5493": [
+[
+"ghomleka",
 1
 ]
 ],
 "hbo:5503": [
 [
 "wachulutsi",
+1
+]
+],
+"hbo:5526": [
+[
+"iyoghubika",
 1
 ]
 ],
@@ -1182,6 +1706,18 @@
 "hbo:5582": [
 [
 "kukinda",
+1
+]
+],
+"hbo:5623": [
+[
+"sarigoni",
+1
+]
+],
+"hbo:5645": [
+[
+"ghamabingu",
 1
 ]
 ],
@@ -1211,23 +1747,37 @@
 ],
 "hbo:5704": [
 [
-"na",
-1
+"mbaka",
+2
 ],
 [
-"mbaka",
+"na",
 1
 ]
 ],
 "hbo:5750": [
 [
+"yungi",
+2
+],
+[
 "keli",
 2
+]
+],
+"hbo:5766a": [
+[
+"ighehile",
+1
 ]
 ],
 "hbo:5769": [
 [
 "ghamatsuwa ghose",
+1
+],
+[
+"ghumwande",
 1
 ]
 ],
@@ -1243,6 +1793,10 @@
 ],
 "hbo:5921": [
 [
+"mmahegha",
+2
+],
+[
 "mna",
 2
 ],
@@ -1251,11 +1805,11 @@
 1
 ],
 [
-"mmahegha",
+"kutawala",
 1
 ],
 [
-"kutawala",
+"mchanya",
 1
 ],
 [
@@ -1265,6 +1819,22 @@
 [
 "hata",
 1
+],
+[
+"kwaajili",
+1
+]
+],
+"hbo:5927": [
+[
+"nitsodina",
+1
+]
+],
+"hbo:5945a": [
+[
+"ayula iyali kuchanya ng ani",
+1
 ]
 ],
 "hbo:5971": [
@@ -1273,9 +1843,21 @@
 2
 ]
 ],
+"hbo:5975": [
+[
+"chakwima",
+1
+]
+],
 "hbo:5999": [
 [
 "usungu",
+1
+]
+],
+"hbo:6030": [
+[
+"ng achimwidika",
 1
 ]
 ],
@@ -1292,6 +1874,12 @@
 "hbo:6223": [
 [
 "tajili",
+1
+]
+],
+"hbo:6240": [
+[
+"kumi",
 1
 ]
 ],
@@ -1334,6 +1922,16 @@
 "hbo:6440": [
 [
 "ichihanga",
+1
+],
+[
+"hambele",
+1
+]
+],
+"hbo:6456": [
+[
+"ipfinyagho",
 1
 ]
 ],
@@ -1397,9 +1995,21 @@
 1
 ]
 ],
+"hbo:6817": [
+[
+"kochililila",
+1
+]
+],
 "hbo:6865": [
 [
 "tiro",
+1
+]
+],
+"hbo:6869": [
+[
+"maghayo",
 1
 ]
 ],
@@ -1453,12 +2063,16 @@
 [
 "wona",
 1
+],
+[
+"wakulole",
+1
 ]
 ],
 "hbo:7223": [
 [
 "mwanduso",
-1
+2
 ]
 ],
 "hbo:7227": [
@@ -1467,9 +2081,27 @@
 1
 ]
 ],
+"hbo:7230": [
+[
+"ng ani",
+1
+]
+],
+"hbo:7404": [
+[
+"ukuchulutsa",
+1
+]
+],
 "hbo:7453": [
 [
 "miyaghe",
+1
+]
+],
+"hbo:7462": [
+[
+"kakuja",
 1
 ]
 ],
@@ -1501,6 +2133,16 @@
 [
 "haulapfighwe",
 1
+],
+[
+"iyotenda",
+1
+]
+],
+"hbo:7843": [
+[
+"kuihinya",
+1
 ]
 ],
 "hbo:7926": [
@@ -1515,7 +2157,17 @@
 3
 ]
 ],
+"hbo:7969": [
+[
+"tatu",
+1
+]
+],
 "hbo:7971": [
+[
+"iyatumighwe",
+1
+],
 [
 "wamhulumsa",
 1
@@ -1525,11 +2177,27 @@
 [
 "wamwasa",
 1
+],
+[
+"nikwasa",
+1
 ]
 ],
 "hbo:8034": [
 [
 "taghwa",
+2
+]
+],
+"hbo:8141": [
+[
+"ghumwaka",
+2
+]
+],
+"hbo:8267": [
+[
+"ughutsu",
 1
 ]
 ],
@@ -1539,9 +2207,37 @@
 1
 ]
 ],
+"hbo:8416": [
+[
+"ukutunitsighwa",
+1
+]
+],
+"hbo:8432": [
+[
+"mghati",
+1
+],
+[
+"haghati",
+1
+]
+],
 "hbo:8451": [
 [
 "ghamalaghitso",
+1
+]
+],
+"hbo:8478": [
+[
+"hanu",
+1
+]
+],
+"hbo:8549": [
+[
+"bila litotso",
 1
 ]
 ],
@@ -1554,6 +2250,12 @@
 "hbo:8659": [
 [
 "tarishishi",
+1
+]
+],
+"hbo:8661": [
+[
+"imkulu wa maasikali",
 1
 ]
 ]
